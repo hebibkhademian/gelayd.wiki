@@ -1,6 +1,6 @@
 
 ***
-Welcome to the glayd wiki!
+                        ****Welcome to the glayd wiki!****
 
 
 از طرف مدیر

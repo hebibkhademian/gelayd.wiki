@@ -1,7 +1,7 @@
 
 ***
                         ****Welcome to the glayd wiki!****
-                                       **glayd**
+                                       glayd
 
 
 از طرف مدیر
